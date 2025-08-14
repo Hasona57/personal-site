@@ -1,0 +1,820 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hassan's Portfolio</title>
+    
+    <!-- Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&family=Rajdhani:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome for icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    
+    <!-- AOS Animation Library -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.css">
+    
+    <!-- Custom Styles -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Loading Screen -->
+    <div id="loading-screen">
+        <div class="loading-content">
+            <div class="loading-logo">
+                <span class="logo-text">HASSAN</span>
+                <div class="logo-subtitle">Initializing Systems...</div>
+            </div>
+            <div class="loading-progress">
+                <div class="progress-bar">
+                    <div class="progress-fill"></div>
+                </div>
+                <div class="loading-percentage">0%</div>
+            </div>
+            <div class="loading-status">Loading neural networks...</div>
+        </div>
+    </div>
+
+    <!-- Mouse Cursor -->
+    <div id="custom-cursor">
+        <div class="cursor-dot"></div>
+        <div class="cursor-ring"></div>
+    </div>
+
+    <!-- Animated Background -->
+    <canvas id="circuit-background"></canvas>
+    
+    <!-- Floating Elements -->
+    <div class="floating-elements">
+        <div class="floating-icon" style="left: 10%; top: 20%; animation-delay: 0s;"><i class="fas fa-microchip"></i></div>
+        <div class="floating-icon" style="left: 80%; top: 15%; animation-delay: 2s;"><i class="fas fa-robot"></i></div>
+        <div class="floating-icon" style="left: 15%; top: 70%; animation-delay: 4s;"><i class="fas fa-wifi"></i></div>
+        <div class="floating-icon" style="left: 85%; top: 75%; animation-delay: 6s;"><i class="fas fa-code"></i></div>
+        <div class="floating-icon" style="left: 50%; top: 10%; animation-delay: 3s;"><i class="fas fa-brain"></i></div>
+        <div class="floating-icon" style="left: 25%; top: 50%; animation-delay: 5s;"><i class="fas fa-cog"></i></div>
+    </div>
+    
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-brand">Hassan.dev</div>
+        <div class="nav-links">
+            <a href="#home">Home</a>
+            <a href="#skills">Skills</a>
+            <a href="#projects">Projects</a>
+            <a href="#dashboard">IoT Lab</a>
+            <a href="#timeline">Journey</a>
+            <a href="#terminal">Terminal</a>
+            <a href="#contact">Contact</a>
+        </div>
+        <div class="nav-toggle">
+            <span></span>
+            <span></span>
+            <span></span>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-content" data-aos="fade-up" data-aos-duration="1000">
+            <h1 class="hero-name" data-aos="zoom-in" data-aos-delay="200" data-text="HASSAN">HASSAN</h1>
+            <div class="hero-title" data-aos="fade-up" data-aos-delay="400">
+                <span class="typing-text"></span>
+                <span class="cursor">|</span>
+            </div>
+            <p class="hero-description" data-aos="fade-up" data-aos-delay="600">Building the future with code, circuits, and creativity</p>
+            <div class="hero-stats" data-aos="fade-up" data-aos-delay="800">
+                <div class="stat-item">
+                    <div class="stat-number" data-count="50">0</div>
+                    <div class="stat-label">IoT Projects</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-number" data-count="25">0</div>
+                    <div class="stat-label">Robots Built</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-number" data-count="100">0</div>
+                    <div class="stat-label">Problems Solved</div>
+                </div>
+            </div>
+            <div class="hero-buttons" data-aos="fade-up" data-aos-delay="1000">
+                <button class="btn btn-primary btn-glow" onclick="scrollToSection('projects')">
+                    <span>View Projects</span>
+                    <div class="btn-particles"></div>
+                </button>
+                <button class="btn btn-secondary btn-glow" onclick="scrollToSection('contact')">
+                    <span>Get In Touch</span>
+                    <div class="btn-particles"></div>
+                </button>
+            </div>
+        </div>
+        <div class="hero-particles"></div>
+        <div class="hero-3d-element">
+            <div class="rotating-cube">
+                <div class="cube-face front"><i class="fas fa-microchip"></i></div>
+                <div class="cube-face back"><i class="fas fa-robot"></i></div>
+                <div class="cube-face right"><i class="fas fa-wifi"></i></div>
+                <div class="cube-face left"><i class="fas fa-code"></i></div>
+                <div class="cube-face top"><i class="fas fa-brain"></i></div>
+                <div class="cube-face bottom"><i class="fas fa-cog"></i></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="skills">
+        <div class="container">
+            <h2 class="section-title" data-aos="fade-up">Technical Skills</h2>
+            <div class="skills-grid">
+                <div class="skill-item" data-skill="95" data-aos="fade-up" data-aos-delay="100">
+                    <div class="skill-icon">
+                        <i class="fab fa-html5"></i>
+                    </div>
+                    <h3>HTML/CSS</h3>
+                    <div class="skill-gauge">
+                        <div class="gauge-fill" data-percentage="95"></div>
+                    </div>
+                    <span class="skill-percentage">95%</span>
+                </div>
+                
+                <div class="skill-item" data-skill="90" data-aos="fade-up" data-aos-delay="200">
+                    <div class="skill-icon">
+                        <i class="fab fa-js"></i>
+                    </div>
+                    <h3>JavaScript</h3>
+                    <div class="skill-gauge">
+                        <div class="gauge-fill" data-percentage="90"></div>
+                    </div>
+                    <span class="skill-percentage">90%</span>
+                </div>
+                
+                <div class="skill-item" data-skill="85" data-aos="fade-up" data-aos-delay="300">
+                    <div class="skill-icon">
+                        <i class="fab fa-python"></i>
+                    </div>
+                    <h3>Python</h3>
+                    <div class="skill-gauge">
+                        <div class="gauge-fill" data-percentage="85"></div>
+                    </div>
+                    <span class="skill-percentage">85%</span>
+                </div>
+                
+                <div class="skill-item" data-skill="95" data-aos="fade-up" data-aos-delay="400">
+                    <div class="skill-icon">
+                        <i class="fas fa-microchip"></i>
+                    </div>
+                    <h3>Arduino/IoT</h3>
+                    <div class="skill-gauge">
+                        <div class="gauge-fill" data-percentage="95"></div>
+                    </div>
+                    <span class="skill-percentage">95%</span>
+                </div>
+                
+                <div class="skill-item" data-skill="80" data-aos="fade-up" data-aos-delay="500">
+                    <div class="skill-icon">
+                        <i class="fas fa-robot"></i>
+                    </div>
+                    <h3>Robotics</h3>
+                    <div class="skill-gauge">
+                        <div class="gauge-fill" data-percentage="80"></div>
+                    </div>
+                    <span class="skill-percentage">80%</span>
+                </div>
+                
+                <div class="skill-item" data-skill="75" data-aos="fade-up" data-aos-delay="600">
+                    <div class="skill-icon">
+                        <i class="fas fa-brain"></i>
+                    </div>
+                    <h3>AI/ML</h3>
+                    <div class="skill-gauge">
+                        <div class="gauge-fill" data-percentage="75"></div>
+                    </div>
+                    <span class="skill-percentage">75%</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="projects">
+        <div class="container">
+            <h2 class="section-title">Featured Projects</h2>
+            <div class="projects-grid">
+                <div class="project-card" data-project="smart-home">
+                    <div class="project-image">
+                        <i class="fas fa-home"></i>
+                    </div>
+                    <div class="project-content">
+                        <h3>Smart Home IoT System</h3>
+                        <p>Complete home automation with ESP32, sensors, and mobile app control</p>
+                        <div class="project-tech">
+                            <span>ESP32</span>
+                            <span>React</span>
+                            <span>Firebase</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="project-card" data-project="robot-arm">
+                    <div class="project-image">
+                        <i class="fas fa-robot"></i>
+                    </div>
+                    <div class="project-content">
+                        <h3>6-DOF Robotic Arm</h3>
+                        <p>Precision manipulator with computer vision and AI object detection</p>
+                        <div class="project-tech">
+                            <span>Arduino</span>
+                            <span>OpenCV</span>
+                            <span>Python</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="project-card" data-project="ai-drone">
+                    <div class="project-image">
+                        <i class="fas fa-plane"></i>
+                    </div>
+                    <div class="project-content">
+                        <h3>Autonomous AI Drone</h3>
+                        <p>Self-flying quadcopter with real-time object tracking and navigation</p>
+                        <div class="project-tech">
+                            <span>Raspberry Pi</span>
+                            <span>TensorFlow</span>
+                            <span>ROS</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="project-card" data-project="iot-monitor">
+                    <div class="project-image">
+                        <i class="fas fa-chart-line"></i>
+                    </div>
+                    <div class="project-content">
+                        <h3>Environmental Monitor</h3>
+                        <p>Multi-sensor network for air quality and weather monitoring</p>
+                        <div class="project-tech">
+                            <span>LoRaWAN</span>
+                            <span>Node.js</span>
+                            <span>MongoDB</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="project-card" data-project="voice-assistant">
+                    <div class="project-image">
+                        <i class="fas fa-microphone"></i>
+                    </div>
+                    <div class="project-content">
+                        <h3>Voice-Controlled Robot</h3>
+                        <p>Natural language processing for robot command and control</p>
+                        <div class="project-tech">
+                            <span>Speech API</span>
+                            <span>NLP</span>
+                            <span>Arduino</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="project-card" data-project="gesture-control">
+                    <div class="project-image">
+                        <i class="fas fa-hand-paper"></i>
+                    </div>
+                    <div class="project-content">
+                        <h3>Gesture Control Interface</h3>
+                        <p>Hand tracking system for contactless device control</p>
+                        <div class="project-tech">
+                            <span>MediaPipe</span>
+                            <span>OpenCV</span>
+                            <span>WebRTC</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Project Modal -->
+    <div id="project-modal" class="modal">
+        <div class="modal-content">
+            <span class="modal-close">&times;</span>
+            <div id="modal-body"></div>
+        </div>
+    </div>
+
+    <!-- IoT Dashboard -->
+    <section id="dashboard" class="dashboard">
+        <div class="container">
+            <h2 class="section-title">IoT Live Dashboard</h2>
+            <div class="dashboard-grid">
+                <div class="dashboard-card">
+                    <h3><i class="fas fa-thermometer-half"></i> Temperature</h3>
+                    <div class="meter-container">
+                        <div class="circular-meter" id="temp-meter">
+                            <div class="meter-value" id="temp-value">23°C</div>
+                        </div>
+                    </div>
+                    <div class="status online">Sensor Online</div>
+                </div>
+                
+                <div class="dashboard-card">
+                    <h3><i class="fas fa-tint"></i> Humidity</h3>
+                    <div class="meter-container">
+                        <div class="circular-meter" id="humidity-meter">
+                            <div class="meter-value" id="humidity-value">65%</div>
+                        </div>
+                    </div>
+                    <div class="status online">Sensor Online</div>
+                </div>
+                
+                <div class="dashboard-card">
+                    <h3><i class="fas fa-map-marker-alt"></i> GPS Location</h3>
+                    <div class="map-placeholder">
+                        <div class="map-marker">
+                            <i class="fas fa-map-pin"></i>
+                        </div>
+                        <div class="coordinates" id="gps-coords">
+                            40.7128, -74.0060
+                        </div>
+                    </div>
+                    <div class="status online">GPS Active</div>
+                </div>
+                
+                <div class="dashboard-card">
+                    <h3><i class="fas fa-heartbeat"></i> System Health</h3>
+                    <div class="health-bars">
+                        <div class="health-item">
+                            <span>CPU</span>
+                            <div class="health-bar">
+                                <div class="health-fill" style="width: 45%"></div>
+                            </div>
+                            <span>45%</span>
+                        </div>
+                        <div class="health-item">
+                            <span>Memory</span>
+                            <div class="health-bar">
+                                <div class="health-fill" style="width: 67%"></div>
+                            </div>
+                            <span>67%</span>
+                        </div>
+                        <div class="health-item">
+                            <span>Storage</span>
+                            <div class="health-bar">
+                                <div class="health-fill" style="width: 23%"></div>
+                            </div>
+                            <span>23%</span>
+                        </div>
+                    </div>
+                    <div class="status online">All Systems Normal</div>
+                </div>
+                
+                <div class="dashboard-card">
+                    <h3><i class="fas fa-wifi"></i> Network Status</h3>
+                    <div class="network-devices">
+                        <div class="device online">
+                            <i class="fas fa-microchip"></i>
+                            <span>ESP32-01</span>
+                        </div>
+                        <div class="device online">
+                            <i class="fas fa-robot"></i>
+                            <span>Robot-Alpha</span>
+                        </div>
+                        <div class="device offline">
+                            <i class="fas fa-camera"></i>
+                            <span>Cam-02</span>
+                        </div>
+                        <div class="device online">
+                            <i class="fas fa-thermometer"></i>
+                            <span>Sensor-Hub</span>
+                        </div>
+                    </div>
+                    <div class="status online">4/5 Devices Online</div>
+                </div>
+                
+                <div class="dashboard-card">
+                    <h3><i class="fas fa-chart-area"></i> Data Analytics</h3>
+                    <div class="mini-chart">
+                        <canvas id="mini-chart" width="200" height="100"></canvas>
+                    </div>
+                    <div class="chart-stats">
+                        <span>Today: 1,247 data points</span>
+                        <span>Uptime: 99.8%</span>
+                    </div>
+                    <div class="status online">Recording Data</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Timeline Section -->
+    <section id="timeline" class="timeline">
+        <div class="container">
+            <h2 class="section-title">My Journey</h2>
+            <div class="timeline-container">
+                <div class="timeline-item" data-year="2020">
+                    <div class="timeline-icon">
+                        <i class="fas fa-lightbulb"></i>
+                    </div>
+                    <div class="timeline-content">
+                        <h3>First Arduino Project</h3>
+                        <p>Started with simple LED blink and temperature sensors. The spark that ignited my passion for IoT and embedded systems.</p>
+                    </div>
+                </div>
+                
+                <div class="timeline-item" data-year="2021">
+                    <div class="timeline-icon">
+                        <i class="fas fa-wifi"></i>
+                    </div>
+                    <div class="timeline-content">
+                        <h3>IoT Network Mastery</h3>
+                        <p>Built my first connected sensor network with ESP32 modules. Learned wireless protocols and cloud integration.</p>
+                    </div>
+                </div>
+                
+                <div class="timeline-item" data-year="2022">
+                    <div class="timeline-icon">
+                        <i class="fas fa-robot"></i>
+                    </div>
+                    <div class="timeline-content">
+                        <h3>Robotics Breakthrough</h3>
+                        <p>Designed and built my first autonomous robot with navigation capabilities. Combined mechanical and software engineering.</p>
+                    </div>
+                </div>
+                
+                <div class="timeline-item" data-year="2023">
+                    <div class="timeline-icon">
+                        <i class="fas fa-brain"></i>
+                    </div>
+                    <div class="timeline-content">
+                        <h3>AI Integration</h3>
+                        <p>Added machine learning and computer vision to robotics projects. Created intelligent systems that can learn and adapt.</p>
+                    </div>
+                </div>
+                
+                <div class="timeline-item" data-year="2024">
+                    <div class="timeline-icon">
+                        <i class="fas fa-network-wired"></i>
+                    </div>
+                    <div class="timeline-content">
+                        <h3>Advanced Systems</h3>
+                        <p>Developing multi-robot coordination and swarm intelligence. Pushing the boundaries of what's possible with IoT and AI.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Terminal Section -->
+    <section id="terminal" class="terminal-section">
+        <div class="container">
+            <h2 class="section-title">Interactive Terminal</h2>
+            <div class="terminal">
+                <div class="terminal-header">
+                    <div class="terminal-controls">
+                        <span class="control close"></span>
+                        <span class="control minimize"></span>
+                        <span class="control maximize"></span>
+                    </div>
+                    <div class="terminal-title">hassan@portfolio:~$</div>
+                </div>
+                <div class="terminal-body" id="terminal-output">
+                    <div class="terminal-line">
+                        <span class="prompt">hassan@portfolio:~$</span>
+                        <span class="command">welcome</span>
+                    </div>
+                    <div class="terminal-response">
+                        Welcome to Hassan's Interactive Portfolio Terminal!
+                        Type 'help' for available commands.
+                        
+                        System Status: ONLINE
+                        Neural Networks: ACTIVE
+                        IoT Devices: 5/5 CONNECTED
+                    </div>
+                </div>
+                <div class="terminal-input-line">
+                    <span class="prompt">hassan@portfolio:~$</span>
+                    <input type="text" id="terminal-input" placeholder="Type a command...">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <h2 class="section-title">Get In Touch</h2>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <h3>Let's Build Something Amazing</h3>
+                    <p>I'm always excited to work on innovative IoT and robotics projects. Whether you have an idea or need technical expertise, let's connect!</p>
+                    
+                    <div class="contact-methods">
+                        <div class="contact-method">
+                            <i class="fas fa-envelope"></i>
+                            <span>hmmmma78@gmail.com</span>
+                        </div>
+                        <div class="contact-method">
+                            <i class="fab fa-linkedin"></i>
+                            <span>linkedin.com/in/hassan-mohamed-649922311</span>
+                        </div>
+                        <div class="contact-method">
+                            <i class="fab fa-github"></i>
+                            <span>github.com/hasona57</span>
+                        </div>
+                        <div class="contact-method">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <span>Giza, Kerdasa, Aburwash</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <form class="contact-form glass-form" id="contact-form">
+                    <div class="form-group">
+                        <input type="text" id="name" required>
+                        <label for="name">Your Name</label>
+                    </div>
+                    
+                    <div class="form-group">
+                        <input type="email" id="email" required>
+                        <label for="email">Email Address</label>
+                    </div>
+                    
+                    <div class="form-group">
+                        <input type="text" id="subject" required>
+                        <label for="subject">Subject</label>
+                    </div>
+                    
+                    <div class="form-group">
+                        <textarea id="message" rows="5" required></textarea>
+                        <label for="message">Your Message</label>
+                    </div>
+                    
+                    <button type="submit" class="btn btn-primary submit-btn">
+                        <span class="btn-text">Send Message</span>
+                        <span class="btn-loading">Sending...</span>
+                    </button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Easter Egg Robot -->
+    <div id="easter-robot" class="easter-robot">
+        <div class="robot-body">
+            <div class="robot-head">
+                <div class="robot-eye"></div>
+                <div class="robot-eye"></div>
+            </div>
+            <div class="robot-torso">
+                <div class="robot-light"></div>
+            </div>
+            <div class="robot-arm left"></div>
+            <div class="robot-arm right"></div>
+            <div class="robot-leg left"></div>
+            <div class="robot-leg right"></div>
+        </div>
+    </div>
+
+    <!-- Success Message -->
+    <div id="success-message" class="success-message">
+        <i class="fas fa-check-circle"></i>
+        <span>Message sent successfully!</span>
+    </div>
+
+    <!-- Scripts -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.js"></script>
+    <script src="js/main.js"></script>
+    
+    <!-- Additional Interactive Features -->
+    <div id="audio-visualizer" class="audio-visualizer">
+        <div class="visualizer-bars">
+            <div class="bar"></div>
+            <div class="bar"></div>
+            <div class="bar"></div>
+            <div class="bar"></div>
+            <div class="bar"></div>
+            <div class="bar"></div>
+            <div class="bar"></div>
+            <div class="bar"></div>
+        </div>
+        <button id="music-toggle">🎵</button>
+    </div>
+    
+    <!-- Hidden Audio Element -->
+    <audio id="background-music" loop preload="auto" style="display: none;">
+        <source src="music/background.mp3" type="audio/mpeg">
+    </audio>
+    
+    <!-- Theme Switcher -->
+    <div id="theme-switcher">
+        <button class="theme-btn" data-theme="cyber">Cyber</button>
+        <button class="theme-btn" data-theme="matrix">Matrix</button>
+        <button class="theme-btn" data-theme="neon">Neon</button>
+    </div>
+    
+    <!-- Scroll Progress -->
+    <div id="scroll-progress"></div>
+    
+    <!-- Back to Top -->
+    <button id="back-to-top">
+        <i class="fas fa-rocket"></i>
+    </button>
+    
+    <!-- Enhanced Neural Network Background -->
+    <canvas id="neural-network-bg" class="neural-network-bg"></canvas>
+    
+    <!-- Advanced Floating Tech Elements -->
+    <div class="floating-tech">
+        <div class="tech-element" data-tech="ai">
+            <div class="tech-icon">🤖</div>
+            <div class="tech-trail"></div>
+            <div class="tech-aura"></div>
+        </div>
+        <div class="tech-element" data-tech="iot">
+            <div class="tech-icon">📡</div>
+            <div class="tech-trail"></div>
+            <div class="tech-aura"></div>
+        </div>
+        <div class="tech-element" data-tech="quantum">
+            <div class="tech-icon">⚛️</div>
+            <div class="tech-trail"></div>
+            <div class="tech-aura"></div>
+        </div>
+        <div class="tech-element" data-tech="blockchain">
+            <div class="tech-icon">🔗</div>
+            <div class="tech-trail"></div>
+            <div class="tech-aura"></div>
+        </div>
+    </div>
+    
+    <!-- Dynamic Particle System -->
+    <div id="particle-system" class="particle-system">
+        <div class="particle" data-type="data"></div>
+        <div class="particle" data-type="energy"></div>
+        <div class="particle" data-type="code"></div>
+        <div class="particle" data-type="innovation"></div>
+        <div class="particle" data-type="future"></div>
+        <div class="particle" data-type="neural"></div>
+        <div class="particle" data-type="quantum"></div>
+        <div class="particle" data-type="cyber"></div>
+    </div>
+    
+    <!-- Energy Field Effects -->
+    <div class="energy-field">
+        <div class="energy-wave" data-wave="1"></div>
+        <div class="energy-wave" data-wave="2"></div>
+        <div class="energy-wave" data-wave="3"></div>
+    </div>
+    
+    <!-- Holographic Grid -->
+    <div class="holographic-grid">
+        <div class="grid-line horizontal" data-line="1"></div>
+        <div class="grid-line horizontal" data-line="2"></div>
+        <div class="grid-line horizontal" data-line="3"></div>
+        <div class="grid-line vertical" data-line="1"></div>
+        <div class="grid-line vertical" data-line="2"></div>
+        <div class="grid-line vertical" data-line="3"></div>
+    </div>
+    
+    <!-- Floating Data Streams -->
+    <div class="data-streams">
+        <div class="data-stream" data-stream="1">
+            <span class="data-bit">1</span>
+            <span class="data-bit">0</span>
+            <span class="data-bit">1</span>
+            <span class="data-bit">0</span>
+        </div>
+        <div class="data-stream" data-stream="2">
+            <span class="data-bit">A</span>
+            <span class="data-bit">I</span>
+            <span class="data-bit">B</span>
+            <span class="data-bit">O</span>
+        </div>
+        <div class="data-stream" data-stream="3">
+            <span class="data-bit">⚡</span>
+            <span class="data-bit">🔮</span>
+            <span class="data-bit">🚀</span>
+            <span class="data-bit">💎</span>
+        </div>
+    </div>
+    
+    <!-- Quantum Field Effects -->
+    <div class="quantum-field">
+        <div class="quantum-particle" data-type="electron"></div>
+        <div class="quantum-particle" data-type="photon"></div>
+        <div class="quantum-particle" data-type="neutron"></div>
+        <div class="quantum-particle" data-type="proton"></div>
+    </div>
+    
+    <!-- DNA Helix Animation -->
+    <div class="dna-helix">
+        <div class="helix-strand left"></div>
+        <div class="helix-strand right"></div>
+        <div class="helix-connections">
+            <div class="connection" data-index="1"></div>
+            <div class="connection" data-index="2"></div>
+            <div class="connection" data-index="3"></div>
+            <div class="connection" data-index="4"></div>
+            <div class="connection" data-index="5"></div>
+        </div>
+    </div>
+    
+    <!-- Matrix Rain Effect -->
+    <div class="matrix-rain">
+        <div class="rain-column" data-column="1"></div>
+        <div class="rain-column" data-column="2"></div>
+        <div class="rain-column" data-column="3"></div>
+        <div class="rain-column" data-column="4"></div>
+        <div class="rain-column" data-column="5"></div>
+    </div>
+    
+    <!-- Orbital System -->
+    <div class="orbital-system">
+        <div class="planet" data-planet="earth">
+            <div class="planet-core"></div>
+            <div class="planet-orbit"></div>
+        </div>
+        <div class="planet" data-planet="mars">
+            <div class="planet-core"></div>
+            <div class="planet-orbit"></div>
+        </div>
+        <div class="planet" data-planet="jupiter">
+            <div class="planet-core"></div>
+            <div class="planet-orbit"></div>
+        </div>
+    </div>
+    
+    <!-- Holographic Interface -->
+    <div class="holographic-interface">
+        <div class="holo-panel" data-panel="1">
+            <div class="holo-content">
+                <div class="holo-icon">🔮</div>
+                <div class="holo-text">AI Core</div>
+            </div>
+        </div>
+        <div class="holo-panel" data-panel="2">
+            <div class="holo-content">
+                <div class="holo-icon">⚡</div>
+                <div class="holo-text">Quantum</div>
+            </div>
+        </div>
+        <div class="holo-panel" data-panel="3">
+            <div class="holo-content">
+                <div class="holo-icon">🌐</div>
+                <div class="holo-text">Network</div>
+            </div>
+        </div>
+    </div>
+    
+    <!-- Time Warp Effect -->
+    <div class="time-warp">
+        <div class="warp-field" data-field="1"></div>
+        <div class="warp-field" data-field="2"></div>
+        <div class="warp-field" data-field="3"></div>
+    </div>
+    
+    <!-- Neural Synapses -->
+    <div class="neural-synapses">
+        <div class="synapse" data-synapse="1"></div>
+        <div class="synapse" data-synapse="2"></div>
+        <div class="synapse" data-synapse="3"></div>
+        <div class="synapse" data-synapse="4"></div>
+        <div class="synapse" data-synapse="5"></div>
+    </div>
+    
+    <!-- Quantum Entanglement -->
+    <div class="quantum-entanglement">
+        <div class="entangled-particle" data-particle="1"></div>
+        <div class="entangled-particle" data-particle="2"></div>
+        <div class="entanglement-line"></div>
+    </div>
+    
+    <!-- Cyber Grid -->
+    <div class="cyber-grid">
+        <div class="grid-node" data-node="1"></div>
+        <div class="grid-node" data-node="2"></div>
+        <div class="grid-node" data-node="3"></div>
+        <div class="grid-node" data-node="4"></div>
+        <div class="grid-node" data-node="5"></div>
+        <div class="grid-node" data-node="6"></div>
+    </div>
+    
+    <!-- Reality Distortion -->
+    <div class="reality-distortion">
+        <div class="distortion-wave" data-wave="1"></div>
+        <div class="distortion-wave" data-wave="2"></div>
+        <div class="distortion-wave" data-wave="3"></div>
+    </div>
+    
+    <script>
+        // Ensure page starts at top immediately
+        window.addEventListener('load', function() {
+            window.scrollTo(0, 0);
+        });
+        
+        // Also ensure it's at top when DOM is ready
+        document.addEventListener('DOMContentLoaded', function() {
+            window.scrollTo(0, 0);
+        });
+    </script>
+    <script src="js/main.js"></script>
+</body>
+</html>
